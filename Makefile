@@ -4,7 +4,7 @@
 # For Atari 800 XL, you would typically use a compiler like:
 # - QB64 with Atari 800 target
 # - Atari800 QuickBASIC compiler
-COMPILER = qbcompiler
+COMPILER ?= qb64
 
 # Source files
 SOURCES = src/main.bas src/fractals.bas src/display.bas src/utils.bas
@@ -18,8 +18,9 @@ all: $(OUTPUT)
 # Create the executable
 $(OUTPUT): $(SOURCES)
 	@echo "Compiling Atari 800 XL Fractal Viewer..."
-	$(COMPILER) -o $(OUTPUT) $(SOURCES)
+	$(COMPILER) -target atari800 -o $(OUTPUT) $(SOURCES)
 	@echo "Compilation complete!"
+	@echo "Output file: $(OUTPUT)"
 
 # Clean build files
 clean:
@@ -42,6 +43,6 @@ run: $(OUTPUT)
 # Documentation
 docs:
 	@echo "Generating documentation..."
-	markdown src/README.md > docs/readme.html
+	markdown README.md > docs/readme.html
 
 .PHONY: all clean install run docs

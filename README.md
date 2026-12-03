@@ -1,38 +1,117 @@
 # QuickBASIC Fractal Viewer for Atari 800 XL
 
-This project implements a fractal viewer for the Atari 800 XL using QuickBASIC. The application features several fractal types calculated using only integer arithmetic, similar to the classic FractInt program.
+A fractal visualization program for the Atari 800 XL, written in QuickBASIC with integer-only calculations similar to classic FractInt.
+
+![Atari 800 XL Fractal Viewer](docs/demo.png)
 
 ## Features
-- Multiple fractal types: Mandelbrot, Julia, Burning Ship, Tricorn
-- High-resolution display modes (320x192)
-- Monochrome and 4-color modes
-- Integer-based calculations for performance
-- Zoom and pan functionality
 
-## Technical Details
-- Target platform: Atari 800 XL
-- Programming language: QuickBASIC
-- Display resolution: 320x192 pixels
-- Color modes: 1-bit (monochrome) or 2-bit (4-color)
+- **Multiple Fractal Types**: Mandelbrot set, Julia set, Burning Ship fractal, and Tricorn fractal
+- **Hi-Res Display Support**: 320x192 pixel resolution with both monochrome and 4-color modes
+- **Integer Arithmetic Only**: Optimized for Atari 800 XL hardware limitations
+- **Interactive Controls**: Zoom, pan, and color mode switching
+- **Memory Efficient**: Designed to run within Atari 800 XL's 64KB RAM constraints
+
+## Technical Specifications
+
+- **Target Platform**: Atari 800 XL (6502 processor)
+- **Display Mode**: Hi-res SCREEN 12 (320x192 pixels)
+- **Color Modes**: 
+  - Monochrome (1-bit: black/white)
+  - 4-color (2-bit: 4 different colors)
+- **Programming Language**: QuickBASIC with integer-only calculations
+- **Memory Usage**: ~20KB program size
+
+## Fractal Types Implemented
+
+1. **Mandelbrot Set** - The classic fractal visualization
+2. **Julia Set** - With parameter c = -0.7 + 0.27015i
+3. **Burning Ship Fractal** - Complex plane with absolute value operations
+4. **Tricorn Fractal** - Similar to Mandelbrot but with conjugate operation
 
 ## Project Structure
+
 ```
 /qbasic/
 ├── README.md          # This file
+├── INSTALL.md         # Installation and setup instructions
 ├── plan.md            # Project plan and specifications
+├── Makefile           # Build configuration
+├── build.sh           # Compilation script
+├── .gitignore         # Git ignore rules
 ├── src/               # Source code directory
 │   ├── main.bas       # Main program entry point
 │   ├── fractals.bas   # Fractal calculation routines
 │   ├── display.bas    # Display and graphics routines
 │   └── utils.bas      # Utility functions
 ├── docs/              # Documentation
-└── assets/            # Graphics and data files
+│   ├── technical_specs.md  # Technical requirements
+│   └── demo.png       # Demo screenshot (placeholder)
+└── qb/                # Development tools directory (placeholder)
 ```
 
-## Getting Started
-1. Install QuickBASIC compiler for Atari 800 XL
-2. Set up the development environment
-3. Compile and run the program
+## Installation & Setup
 
-## Compilation Notes
-The program uses integer arithmetic exclusively to maintain compatibility with Atari 800 XL's hardware limitations.
+### Prerequisites
+- QuickBASIC compiler for Atari 800 XL (QB64 recommended)
+- Atari 800 emulator for testing (Atari800, Altirra, or Stella)
+
+### Quick Setup
+1. Clone this repository:
+```bash
+git clone <your-repo-url>
+```
+
+2. Install a QuickBASIC compiler for Atari 800 XL:
+   - QB64 with Atari 800 target
+   - Or official Atari development tools
+
+3. Compile the program:
+```bash
+./build.sh
+# or
+make
+```
+
+## Usage
+
+Run the compiled program in an Atari 800 emulator:
+
+1. Launch your preferred Atari 800 emulator
+2. Load the compiled `.atr` file
+3. Navigate using keyboard controls:
+   - 1-4: Select fractal type
+   - C: Change color mode
+   - Z: Zoom in
+   - X: Zoom out
+   - Q: Quit
+
+## Development Notes
+
+### Integer Arithmetic Only
+All calculations use integer arithmetic to maintain compatibility with Atari 800 XL's hardware limitations.
+
+### Memory Constraints
+- Program size should remain under 20KB
+- Screen resolution is fixed at 320x192 pixels
+- Color modes are limited to 1-bit or 2-bit
+
+### Performance Considerations
+- Maximum iterations set to 100 for reasonable calculation time
+- Loop optimizations for pixel-by-pixel rendering
+
+## Contributing
+
+This project is designed as an educational example of Atari 800 XL programming. Contributions to improve the fractal algorithms, optimize performance, or add new features are welcome.
+
+## License
+
+This project is for educational purposes and demonstrates QuickBASIC programming techniques for retro computing.
+
+## Author
+
+Michal Samek - bc.michal.samek@gmail.com
+
+## Acknowledgments
+
+Inspired by classic fractal visualization programs like FractInt.

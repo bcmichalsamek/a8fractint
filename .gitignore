@@ -1,0 +1,33 @@
+# QuickBASIC Fractal Viewer for Atari 800 XL
+
+# Compiled binaries and executables
+*.atr
+*.bas
+*.bin
+*.exe
+
+# Temporary files
+*.tmp
+*.bak
+*.old
+
+# IDE specific files
+*.ncb
+*.user
+*.suo
+*.sln
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+
+# Logs and cache
+*.log
+.cache
+
+# Development environment
+qb/

@@ -1,15 +1,19 @@
 # QuickBASIC Fractal Viewer for Atari 800 XL
 
+A fractal visualization program for the Atari 800 XL, written in QuickBASIC with integer-only calculations similar to classic FractInt.
+
 ## Project Overview
-This project will create a fractal viewer for the Atari 800 XL using QuickBASIC. The application will implement several types of fractals using only integer calculations, similar to FractInt, and display them in high-resolution monochromatic or 4-color modes.
+
+This project implements a fractal viewer for the Atari 800 XL using QuickBASIC. The application features several types of fractals calculated using only integer arithmetic, similar to the classic FractInt program, and displays them in high-resolution monochromatic or 4-color modes.
 
 ## Technical Requirements
-- Target platform: Atari 800 XL
-- Programming language: QuickBASIC
-- Display modes:
+
+- **Target platform**: Atari 800 XL
+- **Programming language**: QuickBASIC
+- **Display modes**:
   - Hi-res monochromatic (320x192)
   - 4-color mode (320x192)
-- Fractal types to implement:
+- **Fractal types to implement**:
   - Mandelbrot set
   - Julia set
   - Burning Ship fractal
@@ -41,27 +45,55 @@ This project will create a fractal viewer for the Atari 800 XL using QuickBASIC.
 4. Performance optimization
 
 ## File Structure
+
 ```
 /qbasic/
-├── README.md
-├── plan.md
+├── README.md          # This file
+├── INSTALL.md         # Installation and setup instructions
+├── plan.md            # Project plan and specifications
+├── Makefile           # Build configuration
+├── build.sh           # Compilation script
+├── .gitignore         # Git ignore rules
 ├── src/
-│   ├── main.bas
-│   ├── fractals.bas
-│   ├── display.bas
-│   └── utils.bas
+│   ├── main.bas       # Main program entry point
+│   ├── fractals.bas   # Fractal calculation routines
+│   ├── display.bas    # Display and graphics routines
+│   └── utils.bas      # Utility functions
 ├── docs/
-│   └── technical_specs.md
-└── assets/
-    └── (graphics and data files)
+│   ├── technical_specs.md  # Technical requirements
+│   └── demo.png       # Demo screenshot (placeholder)
+└── qb/
+    └── README.md      # Development tools directory
 ```
 
 ## Technical Specifications
-- Resolution: 320x192 pixels
-- Color modes:
+
+- **Resolution**: 320x192 pixels
+- **Color modes**:
   - Monochrome: 1 bit per pixel
   - 4-color: 2 bits per pixel
-- Integer arithmetic only (no floating point)
-- Memory constraints: Atari 800 XL RAM limitations
-- Screen memory layout for hi-res mode
+- **Integer arithmetic only**: No floating point operations
+- **Memory constraints**: Atari 800 XL RAM limitations (64KB)
+- **Screen memory layout**: Hi-res mode implementation
+
+## Fractal Types Implemented
+
+1. **Mandelbrot Set** - The classic fractal visualization
+2. **Julia Set** - With parameter c = -0.7 + 0.27015i
+3. **Burning Ship Fractal** - Complex plane with absolute value operations
+4. **Tricorn Fractal** - Similar to Mandelbrot but with conjugate operation
+
+## Development Notes
+
+### Integer Arithmetic Only
+All calculations use integer arithmetic to maintain compatibility with Atari 800 XL's hardware limitations.
+
+### Memory Constraints
+- Program size should remain under 20KB
+- Screen resolution is fixed at 320x192 pixels
+- Color modes are limited to 1-bit or 2-bit
+
+### Performance Considerations
+- Maximum iterations set to 100 for reasonable calculation time
+- Loop optimizations for pixel-by-pixel rendering
 ```
