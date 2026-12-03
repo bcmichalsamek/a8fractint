@@ -5,10 +5,10 @@ DECLARE FUNCTION MandelbrotIter (cx AS SINGLE, cy AS SINGLE) AS INTEGER
 DECLARE FUNCTION JuliaIter (cx AS SINGLE, cy AS SINGLE, zx AS SINGLE, zy AS SINGLE) AS INTEGER
 DECLARE FUNCTION BurningShipIter (cx AS SINGLE, cy AS SINGLE) AS INTEGER
 DECLARE FUNCTION TricornIter (cx AS SINGLE, cy AS SINGLE) AS INTEGER
+DECLARE SUB RenderFractal (fractalType AS INTEGER)
 
 ' Constants for integer calculations
 CONST MAX_ITER = 100
-CONST SCALE_FACTOR = 1000000
 
 ' Mandelbrot set calculation using integer arithmetic
 FUNCTION MandelbrotIter (cx AS SINGLE, cy AS SINGLE) AS INTEGER

@@ -6,10 +6,7 @@ DECLARE SUB DrawMenu ()
 DECLARE SUB HandleInput ()
 DECLARE SUB InitDisplay ()
 DECLARE SUB ShowFractal (fractalType AS INTEGER)
-DECLARE SUB Mandelbrot ()
-DECLARE SUB JuliaSet ()
-DECLARE SUB BurningShip ()
-DECLARE SUB Tricorn ()
+DECLARE SUB RenderFractal (fractalType AS INTEGER)
 
 ' Global variables
 DIM SHARED fractalType AS INTEGER
@@ -98,41 +95,9 @@ END SUB
 SUB ShowFractal (fractalType AS INTEGER)
     CLS
     
-    SELECT CASE fractalType
-        CASE 1
-            CALL Mandelbrot
-        CASE 2
-            CALL JuliaSet
-        CASE 3
-            CALL BurningShip
-        CASE 4
-            CALL Tricorn
-    END SELECT
+    ' Render the fractal
+    CALL RenderFractal(fractalType)
     
     PRINT "Press any key to continue..."
     INPUT key$
-END SUB
-
-' Placeholder for Mandelbrot set calculation
-SUB Mandelbrot
-    ' This will be implemented in fractals.bas
-    PRINT "Mandelbrot Set Calculation"
-END SUB
-
-' Placeholder for Julia set calculation
-SUB JuliaSet
-    ' This will be implemented in fractals.bas
-    PRINT "Julia Set Calculation"
-END SUB
-
-' Placeholder for Burning Ship fractal
-SUB BurningShip
-    ' This will be implemented in fractals.bas
-    PRINT "Burning Ship Fractal"
-END SUB
-
-' Placeholder for Tricorn fractal
-SUB Tricorn
-    ' This will be implemented in fractals.bas
-    PRINT "Tricorn Fractal"
 END SUB

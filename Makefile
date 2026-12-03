@@ -1,6 +1,9 @@
 # Makefile for Atari 800 XL Fractal Viewer
 
 # Compiler (this would be specific to Atari development environment)
+# For Atari 800 XL, you would typically use a compiler like:
+# - QB64 with Atari 800 target
+# - Atari800 QuickBASIC compiler
 COMPILER = qbcompiler
 
 # Source files
@@ -28,6 +31,7 @@ install:
 	@echo "Setting up Atari 800 XL development environment..."
 	@echo "Please ensure QuickBASIC compiler is installed."
 	@echo "This may require installing Atari development tools."
+	@echo "For example: QB64 with Atari 800 target, or Atari800 QuickBASIC compiler."
 
 # Run the program in emulator
 run: $(OUTPUT)
