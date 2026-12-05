@@ -1,24 +1,22 @@
 # Makefile for Atari 800 XL Fractal Viewer
 
-# Compiler (this would be specific to Atari development environment)
-# For Atari 800 XL, you would typically use a compiler like:
-# - QB64 with Atari 800 target
-# - Atari800 QuickBASIC compiler
-COMPILER ?= qb64
+# FastBasic compiler for Atari 800 XL
+# Uses integer-only compilation mode for maximum compatibility
+COMPILER ?= fastbasic
 
 # Source files
 SOURCES = src/main.bas src/fractals.bas src/display.bas src/utils.bas
 
-# Output file
-OUTPUT = fractal_viewer.atr
+# Output file (Atari XEX format)
+OUTPUT = fractal_viewer.xex
 
 # Default target
 all: $(OUTPUT)
 
-# Create the executable
+# Create the executable using FastBasic compiler
 $(OUTPUT): $(SOURCES)
-	@echo "Compiling Atari 800 XL Fractal Viewer..."
-	$(COMPILER) -target atari800 -o $(OUTPUT) $(SOURCES)
+	@echo "Compiling Atari 800 XL Fractal Viewer with FastBasic..."
+	$(COMPILER) -t:atari-int $(SOURCES) -o $(OUTPUT)
 	@echo "Compilation complete!"
 	@echo "Output file: $(OUTPUT)"
 
@@ -27,12 +25,12 @@ clean:
 	rm -f $(OUTPUT)
 	rm -rf *.tmp
 
-# Install dependencies (placeholder for Atari-specific setup)
+# Install dependencies (FastBasic setup)
 install:
-	@echo "Setting up Atari 800 XL development environment..."
-	@echo "Please ensure QuickBASIC compiler is installed."
-	@echo "This may require installing Atari development tools."
-	@echo "For example: QB64 with Atari 800 target, or Atari800 QuickBASIC compiler."
+	@echo "Setting up Atari 800 XL development environment with FastBasic..."
+	@echo "Please ensure FastBasic compiler is installed."
+	@echo "For example: Download from https://github.com/dmsc/fastbasic/releases"
+	@echo "CC65 tools should also be installed for compilation."
 
 # Run the program in emulator
 run: $(OUTPUT)

@@ -1,15 +1,15 @@
 # QuickBASIC Fractal Viewer for Atari 800 XL
 
-A fractal visualization program for the Atari 800 XL, written in QuickBASIC with integer-only calculations similar to classic FractInt.
+A fractal visualization program for the Atari 800 XL, written in FastBasic with integer-only calculations similar to classic FractInt.
 
 ## Project Overview
 
-This project implements a fractal viewer for the Atari 800 XL using QuickBASIC. The application features several types of fractals calculated using only integer arithmetic, similar to the classic FractInt program, and displays them in high-resolution monochromatic or 4-color modes.
+This project implements a fractal viewer for the Atari 800 XL using FastBasic. The application features several types of fractals calculated using only integer arithmetic, similar to the classic FractInt program, and displays them in high-resolution monochromatic or 4-color modes.
 
 ## Technical Requirements
 
 - **Target platform**: Atari 800 XL
-- **Programming language**: QuickBASIC
+- **Programming language**: FastBasic
 - **Display modes**:
   - Hi-res monochromatic (320x192)
   - 4-color mode (320x192)

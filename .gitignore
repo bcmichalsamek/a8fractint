@@ -5,6 +5,7 @@
 *.bas
 *.bin
 *.exe
+*.xex
 
 # Temporary files
 *.tmp
@@ -31,3 +32,4 @@ dist/
 
 # Development environment
 qb/
+fastbasic/
