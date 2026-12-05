@@ -96,4 +96,11 @@ All calculations use integer arithmetic to maintain compatibility with Atari 800
 ### Performance Considerations
 - Maximum iterations set to 100 for reasonable calculation time
 - Loop optimizations for pixel-by-pixel rendering
+
+## Related Resources
+
+For additional inspiration and reference material on Atari 8-bit fractal implementations, see:
+- [Other Atari Fractal Software](docs/other_fractal_sw.md) - Documentation of classic fractal programs and resources
+
+This project follows the same principles as historical implementations while providing a modern code structure.
 ```

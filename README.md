@@ -112,6 +112,11 @@ This project is for educational purposes and demonstrates QuickBASIC programming
 
 Michal Samek - bc.michal.samek@gmail.com
 
+## Related Resources
+
+For additional information about fractal programs on Atari 8-bit computers, see:
+- [Other Atari Fractal Software](docs/other_fractal_sw.md) - Documentation of classic fractal implementations and resources
+
 ## Acknowledgments
 
 Inspired by classic fractal visualization programs like FractInt.
